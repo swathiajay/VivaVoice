@@ -1,0 +1,27 @@
+# Core application
+streamlit>=1.39.0
+pandas
+plotly
+
+# PDF processing
+pypdf
+pymupdf
+
+# Machine Learning and evaluation
+scikit-learn
+
+# Voice transcription
+SpeechRecognition
+
+# API and environment configuration
+requests
+python-dotenv
+fastapi
+uvicorn[standard]
+
+# Testing
+pytest
+
+# Optional: install sentence-transformers and a local model for SBERT.
+# Evaluation falls back to TF-IDF when it is unavailable.
+streamlit-ace
